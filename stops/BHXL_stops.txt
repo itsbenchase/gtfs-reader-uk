@@ -1,0 +1,2 @@
+9400ZZARAIL1,Birmingham Intl Rail Station (Air-Rail Link),52.45047343,-1.72618246
+9400ZZARAIR1,Birmingham International Airport (Air-Rail link),52.4530675,-1.73227317

@@ -1,0 +1,2 @@
+221;Carmarthen Bus Station Stand 3 - Isfryn Bus Depot;[5839936005955785186, 5755880504650164241];[09:20, 13:35];[[4], [4]]
+223;Carmarthen Bus Station Stand 2 - Efailwen;[];[];[]

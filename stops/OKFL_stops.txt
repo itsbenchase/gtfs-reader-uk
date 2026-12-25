@@ -1,0 +1,21 @@
+9300PWY,Papa Westray Orkney Ferry Terminal,59.32685037,-2.89155079
+9300PWL,Westray Pierowall Orkney Ferry Terminal,59.32370109,-2.97394909
+9300TWL,Tingwall Orkney Ferry Terminal,59.08867438,-3.04345313
+9300ROU,Rousay Orkney Ferry Terminal,59.1303445,-2.98618738
+9300EGI,Egilsay Orkney Ferry Terminal,59.15578661,-2.94271636
+9300WYR,Wyre Orkney Ferry Terminal,59.12483482,-2.97248996
+9300KWL,Kirkwall Orkney Ferry Terminal,58.98648467,-2.96035662
+9300RAP,Rapness Orkney Ferry Terminal,59.24870024,-2.85844078
+9300NDY,Sanday Orkney Ferry Terminal,59.190568,-2.69649866
+9300SPY,Shapinsay Orkney Ferry Terminal,59.03132484,-2.909567
+9300KWS,Kirkwall Shapinsay Ferry Terminal,58.98531635,-2.96046328
+9300SNS,Stromness Orkney Ferry Terminal,58.96466064,-3.2953224
+9300NHY,North Hoy Orkney Ferry Terminal,58.91621849,-3.31182812
+9300GAE,Graemsay Orkney Ferry Terminal,58.93119503,-3.26726228
+9300HTN,Houton Orkney Ferry Terminal,58.91720177,-3.18388181
+9300LYS,Lyness Orkney Ferry Terminal,58.83354052,-3.1915938
+9300LHP,Longhope Orkney Ferry Terminal,58.80043473,-3.20703841
+9300FLH,Flotta Orkney Ferry Terminal,58.83808837,-3.1282516
+9300NRO,North Ronaldsay Orkney Ferry Terminal,59.35558263,-2.44093902
+9300STY,Stronsay Orkney Ferry Terminal,59.14261891,-2.59789159
+9300EDY,Eday Orkney Ferry Terminal,59.1555308,-2.7473839

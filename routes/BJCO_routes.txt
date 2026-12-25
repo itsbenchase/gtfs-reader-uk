@@ -1,0 +1,3 @@
+650;Princes Park - Walderslade - Bluebell Hill - Maidstone - Aylesford School;[6566437159300950400, 7520148802170584589];[06:45, 15:20];[[0, 4], [0, 4]]
+D1;Longfield Academy - South Darenth - Horton Kirby;[6030296029523284320, 7493978649782460994];[07:48, 15:25];[[0, 4], [0, 4]]
+G1;Denton - Gravesend - Meopham - Longfield Academy;[4653496956329411375, 7272821757064925040];[06:43, 15:25];[[0, 4], [0, 4]]

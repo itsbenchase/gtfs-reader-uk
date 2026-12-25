@@ -1,0 +1,5 @@
+1A;Amberley - Storrington - Pulborough;[4165506197163128635, 8180346743936002804];[10:15, 12:03];[[0], [0]]
+1B;Rackham Street - Amberley - Slindon - Bognor Regis;[8253091482243662508, 744713897436179898];[12:35, 15:30];[[0], [0]]
+1C;Havenwood Park - Slindon - Amberley - Worthing;[];[];[]
+1D;Rackham Street - Amberley - Slindon - Rustington;[909981015396502658, 6444409951321177636];[09:35, 12:15];[[3], [3]]
+1E;Rackham Street - Amberley - Slindon - Chichester;[5411639710784470982, 7024283517408156631];[09:35, 13:30];[[2], [2]]

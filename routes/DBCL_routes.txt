@@ -1,0 +1,8 @@
+436;Hereford, Shire Hall - Swainshill, Stretton Sugwas Turn;[1213551568810608814];[13:00];[[2]]
+31;Highway Star Diner - Cantilupe Road;[];[];[]
+456;Lewell Street - Hereford Country Bus Station;[3569369007867272300, 3219159743826530946, 724207294603387077, 8162512801766570642, 5378565643165231161, 5231839860909386502, 1612489976966630885, 6022203160498854309];[09:20, 09:20, 09:20, 09:20, 13:00, 13:00, 13:00, 13:00];[[2], [1], [5], [3], [3], [5], [2], [1]]
+457;Lewell Street - Hereford Country Bus Station;[];[];[]
+459;Market House - Cantilupe Road;[];[];[]
+478;Glebe Orchard - Shire Hall;[5578718771917690216, 1628212555414349773];[09:25, 13:05];[[0], [0]]
+479;Glebe Orchard - Market House;[];[];[]
+54;School - Monmouth Bus Station Stand 2;[436640058128792540, 6706032892882868727];[09:30, 12:50];[[4], [4]]

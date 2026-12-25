@@ -1,0 +1,5 @@
+CB2;(Corby) Chapel Lane - (Wellingb') Stanwick Lakes Country Park;[2192369118982748440, 3020456643844747514];[09:30, 12:20];[[0], [0]]
+CB3;(Corby) George Street Stop D - Market Hall;[252340640403126758, 4417523438527846584];[09:15, 12:40];[[1], [1]]
+CB4;(Corby) George Street Stop D - Bus Station;[3594696216157955734, 5955367634802310726];[09:30, 12:45];[[2], [2]]
+CB5;(Rushden) Rushden Lakes - (Stanion) Grays Drive;[4979837994933155074, 1355205707965356997];[09:30, 12:30];[[3], [3]]
+CB6;(Stoke Albany) White Horse PH - (Corby) Health Centre;[3973039135312244053, 6410259501141692096];[09:30, 12:30];[[4], [4]]

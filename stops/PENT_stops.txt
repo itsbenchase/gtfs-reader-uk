@@ -1,0 +1,2 @@
+9300GIL,Gills Bay Ferry Terminal,58.63920008,-3.16165675
+9300SMH,St Margarets Hope Ferry Terminal,58.83224225,-2.96171466

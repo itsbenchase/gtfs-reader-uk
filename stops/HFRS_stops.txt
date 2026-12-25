@@ -1,0 +1,2 @@
+9300FWL,Fort William Ferry Landing,56.81693474,-5.11491652
+9300CAM,Camusnagaul Ferry Landing,56.82794124,-5.12373347

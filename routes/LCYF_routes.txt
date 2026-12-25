@@ -1,0 +1,2 @@
+585S;The Black Lion - Aberystwyth Bus Station Stand 7;[];[];[]
+YA05;Aberaeron Comprehensive School - The Black Lion;[590412856551070489, 1968832371921894652];[07:58, 15:26];[[0, 4], [0, 4]]

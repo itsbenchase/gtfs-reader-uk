@@ -1,0 +1,4 @@
+9300POL1,Polruan Ferry Landing,50.32963868,-4.63482411
+9300FTQ1,Fowey Town Quay Ferry Landing,50.33509581,-4.63415646
+9300BOD1,Bodinnick Ferry Landing,50.33968372,-4.63016577
+9300FCQ1,Fowey Custom House Quay Ferry Landing,50.3405356,-4.63345962

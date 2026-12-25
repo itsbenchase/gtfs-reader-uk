@@ -1,0 +1,3 @@
+MV1;The Thomas Lord - Fareham Library;[7128074003640875128];[09:30];[[0]]
+MV3;Soberton Village Hall - Petersfield Square;[2498928432075826783];[09:30];[[2]]
+MVC;Soberton Village Hall - The Broadway;[288620832891078607];[09:30];[[4]]

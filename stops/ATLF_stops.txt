@@ -1,0 +1,2 @@
+9300FOA,Foula Shetland Ferry Terminal,60.1336438,-2.04822753
+9300WLS,Walls Shetland Ferry Terminal,60.22378068,-1.56841355

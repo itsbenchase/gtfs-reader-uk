@@ -1,0 +1,3 @@
+9300MGK,Mallaig (for Knoydart) Ferry Terminal,57.00598786,-5.82755308
+9300IVE,Inverie Ferry Landing,57.03658205,-5.68303659
+9300TLN,Tarbet (Loch Nevis) Ferry Landing,56.97087047,-5.636308

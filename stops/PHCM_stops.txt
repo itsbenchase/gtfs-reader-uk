@@ -1,0 +1,2 @@
+9300PHY1,Rock Padstow Ferry Landing,50.54485507,-4.92598656
+9300PAD1,Padstow Ferry Landing,50.54235199,-4.9360797

@@ -1,0 +1,2 @@
+9300COM1,West Cowes Floating Bridge,50.75789148,-1.2920952
+9300COF1,East Cowes Floating Bridge,50.75736981,-1.29060029

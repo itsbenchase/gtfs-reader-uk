@@ -1,0 +1,2 @@
+9300WWS1,Woolwich Ferry South Pier,51.49516305,0.06232942
+9300WWC1,Woolwich Ferry North Pier,51.49775724,0.0610634

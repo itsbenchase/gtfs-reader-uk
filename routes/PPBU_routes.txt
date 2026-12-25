@@ -1,0 +1,2 @@
+686;Frederick Lunt Avenue / Wiltons Drive - Cumber Lane / Milton Avenue;[1145914476065810359];[14:55];[[0, 1, 2]]
+838;Hillfoot Avenue / Hunts Cross Station - Crosby Road South / Liverpool Freeport;[5988677049986495110, 6616926707471968416];[06:19, 06:19];[[0, 1, 2, 4], [3]]

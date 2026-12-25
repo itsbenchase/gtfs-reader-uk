@@ -1,0 +1,7 @@
+CH1;Nyewood - East Harting - South Harting -Chichester;[4792295598830525763, 4404118384468216749];[10:45, 13:30];[[1], [1]]
+PD1;Nyewood - East Harting -South Harting -Petersfield;[252803059587783724, 50858329731709335];[10:00, 12:15];[[2], [2]]
+PD3;Nyewood - East Harting- South Harting- Petersfield;[791379951814585546, 7781973132461467189];[10:00, 12:15];[[4], [4]]
+PD5;Nyewood - East Harting -South Harting -Petersfield;[2181717907694811199, 8369954579901672064];[09:20, 11:30];[[5], [5]]
+PD1;Furze Meadow - Car Park;[8382842511470716757, 1674990713321366288];[10:00, 12:15];[[2], [2]]
+PD3;Furze Meadow - Car Park;[526259191988381561, 7741547590061327303];[10:00, 12:15];[[4], [4]]
+PD5;Furze Meadow - Car Park;[];[];[]

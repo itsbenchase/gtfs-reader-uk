@@ -1,0 +1,6 @@
+1;Dalkeith - Straiton;[773074044376801111];[09:31];[[0]]
+2;Straiton - Dalkeith via Gorebridge;[7036455769884252333];[10:15];[[0]]
+3;Straiton circular - Dalkeith;[6574430046762897438];[11:31];[[0]]
+4;Gorebridge circular - Dalkeith;[6013175633011531511];[12:40];[[0]]
+5;Dalkeith - The Jewel;[4117970324151478712];[14:01];[[0]]
+6;The Jewel - Dalkeith;[8366427071809830881];[15:20];[[0]]

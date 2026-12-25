@@ -1,0 +1,2 @@
+9300HIE1,Hayling Island Ferry Landing,50.79605594,-1.02510699
+9300HIW1,Eastney Ferry Landing,50.79652808,-1.02996406

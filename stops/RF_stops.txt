@@ -1,0 +1,2 @@
+9300SOV1,Southampton Vehicle Ferry Terminal,50.8956204,-1.40623671
+9300COW1,East Cowes Ferry Terminal,50.75921471,-1.2908276

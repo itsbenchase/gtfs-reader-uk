@@ -1,0 +1,2 @@
+555;Scarborough Rail Station to Filey Bus Station;[];[];[]
+777S;Seamer to Graham School, Scarborough;[1206691173783968756, 5968503313654512952];[07:50, 15:25];[[0, 4], [0, 4]]

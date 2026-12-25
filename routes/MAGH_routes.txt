@@ -1,0 +1,7 @@
+618;Archbishop Blanche School H&R - Fir Tree Drive North / Pinewood Avenue;[];[];[]
+619;Huyton Bus Station - Archbishop Blanche School H&R;[];[];[]
+698;Leach Croft / Waterpark Drive - Storrington Avenue / St John Bosco;[6890710393398445982, 8506902760800832593];[15:05, 15:55];[[0, 1, 2], [0, 1, 2]]
+705;Liverpool Road / Windy Harbour Road - Roe Lane / High Park Place;[];[];[]
+780;Crosby Village - Chesterfield Road / Lyndhurst Road;[];[];[]
+Beatles Explorer;Gower Street / Salthouse Quay;[9120878875342284842, 4233417246854446378];[12:00, 14:00];[[0, 1, 2, 4, 6], [6]]
+City Explorer 101;Gower Street / Salthouse Quay - Gower Street / Salthouse Quay;[];[];[]

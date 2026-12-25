@@ -1,0 +1,2 @@
+9300GOS1,Gosport Ferry Terminal,50.79484742,-1.11612404
+9300PMH1,Portsmouth Harbour Station Pier,50.79701653,-1.10927227

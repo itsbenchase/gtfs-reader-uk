@@ -1,0 +1,2 @@
+9300DNV1,Dartmouth Naval College Ferry Terminal,50.35680927,-3.5764406
+9300HOO1,Kingswear Hoodown Ferry Terminal,50.3596556,-3.57347002

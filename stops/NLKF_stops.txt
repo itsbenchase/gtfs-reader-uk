@@ -1,0 +1,5 @@
+9300SNS,Stromness Orkney Ferry Terminal,58.96466064,-3.2953224
+9300SCR,Scrabster Ferry Terminal,58.61245968,-3.53976184
+9300ABA,Aberdeen Ferry Terminal,57.14480477,-2.09169789
+9300KWH,Kirkwall Orkney Hatston Ferry Terminal,58.99988059,-2.9740804
+9300LHM,Lerwick Shetland Holmsgarth Ferry Terminal,60.16258222,-1.15756691

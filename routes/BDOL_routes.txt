@@ -1,0 +1,8 @@
+62;Weston-super-Mare - Banwell - Rooksbridge - Bridgwater College;[58049483253651738, 8626194070652742736];[07:12, 16:50];[[0, 4], [0, 4]]
+66;Axbridge - Cheddar - Wedmore - Mark - Bridgwater College;[3457132514918857292, 7733618013061283082];[07:40, 16:35];[[0, 4], [0, 4]]
+B1;Bristol Grammar School - QEH Schoool - Nailsea - Congresbury - Worle;[7512392663425520561, 3071887055290264779];[06:49, 16:10];[[0, 4], [0, 4]]
+B2;Clevedon - Portishead - Redmaids High School;[6365078427801200329, 1019747350468811143];[07:11, 16:15];[[0, 4], [0, 4]]
+K1;Weston-super-Mare - Kings of Wessex Academy;[6470129673336815444, 7299740032995547935];[07:30, 15:30];[[0, 4], [0, 4]]
+W1;Milton Road - Worle - Churchill Academy;[2731470377083731595, 3754119511404794060];[07:15, 15:30];[[0, 4], [0, 4]]
+W2;Uphill School - Churchill Academy;[7918853133177487817, 1694432653013530555];[07:22, 15:30];[[0, 4], [0, 4]]
+W3;Hutton - Weston-super-Mare - Churchill Academy;[1526158843283186185, 3376139256097224614];[07:25, 15:30];[[0, 4], [0, 4]]

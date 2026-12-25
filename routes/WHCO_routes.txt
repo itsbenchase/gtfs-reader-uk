@@ -1,0 +1,2 @@
+TM01;Red House Lane bus stop - Thomas Mills High School;[1268509032453723912, 4302983374045134259];[07:47, 15:50];[[0, 4], [0, 4]]
+TM02;Chapel Road - Thomas Mills High School;[442348660702859377, 4252985640042609636];[07:40, 15:50];[[0, 1, 2, 4], [0, 1, 2, 4]]

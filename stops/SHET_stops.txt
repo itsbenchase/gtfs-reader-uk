@@ -1,0 +1,15 @@
+9300ULS,Ulsta Shetland Ferry Terminal,60.49611501,-1.15859635
+9300TOF,Toft Shetland Ferry Terminal,60.46689765,-1.20692588
+9300MYF,Bressay Shetland Ferry Terminal,60.15706188,-1.12324684
+9300LRK,Lerwick Shetland Esplanade Ferry Terminal,60.15563807,-1.14306357
+9300GUT,Gutcher Shetland Ferry Terminal,60.6729113,-0.99642599
+9300BMT,Belmont (Unst Shetland) Ferry Terminal,60.68311934,-0.96677873
+9300ODD,Oddsta Shetland Ferry Terminal,60.6294231,-0.93099097
+9300LAX,Laxo Shetland Ferry Terminal,60.35213087,-1.17029861
+9300SYM,Whalsay Shetland Ferry Terminal,60.34185954,-1.02845625
+9300WBU,West Burrafirth Shetland Ferry Terminal,60.29553316,-1.53989997
+9300PST,Papa Stour Shetland Ferry Terminal,60.3312842,-1.67270026
+9300OUT,Out Skerries Shetland Ferry Terminal,60.42265179,-0.75120704
+9300VID,Vidlin Shetland Ferry Terminal,60.37279056,-1.12937283
+9300SUM,Grutness Shetland Ferry Terminal,59.87438583,-1.27849736
+9300FIE,Fair Isle Shetland Ferry Terminal,59.53786544,-1.6035022

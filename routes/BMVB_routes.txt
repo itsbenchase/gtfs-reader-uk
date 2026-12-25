@@ -1,0 +1,5 @@
+Andover;Russell Drive - Andover Bus Station;[];[];[]
+RMS;Romsey Bus Station - New Street;[2115093976433840413, 8507605076122577283];[12:45, 15:30];[[4], [4]]
+Salisbury;Russell Drive - New Canal;[4663859744998999523, 387933556307838374];[09:30, 12:30];[[1], [1]]
+Southampton;WestQuay - New Street;[];[];[]
+Winchester;Russell Drive - The Broadway;[8548304122667748811, 1939998534126624133];[10:40, 14:00];[[3], [3]]

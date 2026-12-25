@@ -1,0 +1,3 @@
+900;Port Talbot Bus Station Stand 4 - Neath Port Talbot College;[5039396778132070336];[07:45];[[0, 4]]
+908;Neath College - Croeserw Club;[7890020393123497623, 5193745136436483773];[07:12, 16:48];[[0, 4], [0, 4]]
+909;Tollgate Park - Neath Port Talbot College;[8470231431240942200, 5067740958677520496, 4070893455857369750];[08:40, 09:00, 16:10];[[0, 4], [0, 4], [0, 4]]

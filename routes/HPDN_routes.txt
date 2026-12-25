@@ -1,0 +1,1 @@
+HH1;Harpenden - Kinsbourne Green - Harpenden - Hatching Green - Harpenden - Hatching Green - Harpenden - Kinsbourne Green - Harpenden;[244292764627854742, 1807276936048506473, 2698526179493097560, 268520748575150173];[09:25, 10:55, 13:30, 15:00];[[0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]]

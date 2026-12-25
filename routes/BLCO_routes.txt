@@ -1,0 +1,4 @@
+Mills 1;The Almshouses - Thomas Mills School;[1651647824477078121, 8175102595870070325];[07:40, 16:00];[[0, 4], [0, 4]]
+Mills 2;Beaconsfield Road - Thomas Mills School;[212123810616323669, 1615612917369685809];[07:20, 16:00];[[0, 4], [0, 4]]
+Mills 3;School - Thomas Mills School;[6751754604821193540, 1557741836035817636];[08:10, 16:00];[[0, 4], [0, 4]]
+Mills 4;Butchers Arms - Thomas Mills School;[7239328425281213629, 8779930884604146519];[07:55, 16:00];[[0, 4], [0, 4]]

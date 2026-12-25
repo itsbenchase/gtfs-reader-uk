@@ -1,0 +1,7 @@
+9300BRT1,Temple Meads Station Ferry Landing,51.45150671,-2.58137406
+9300BRC1,Castle Park Ferry Landing,51.45498536,-2.58880144
+9300BRP1,Prince Street Bridge Ferry Landing,51.44830795,-2.59701857
+9300WWH1,Wapping Wharf,51.44975465,-2.60247706
+9300BRG1,ss Great Britain Ferry Landing,51.44906458,-2.60725994
+9300BRH1,Mardyke Ferry Landing,51.4492047,-2.61316184
+9300BRE1,The Cottage Ferry Landing,51.44683206,-2.61636771

@@ -1,0 +1,2 @@
+9300ITC1,West Itchenor Ferry Landing,50.80729461,-0.86656951
+9300BHH1,Bosham Hoe Ferry Landing,50.81217745,-0.86561391

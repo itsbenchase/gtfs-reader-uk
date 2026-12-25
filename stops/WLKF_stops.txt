@@ -1,0 +1,6 @@
+9300FSB1,Fishbourne IOW Ferry Terminal,50.73469317,-1.21259489
+9300PMH1,Portsmouth Harbour Station Pier,50.79701653,-1.10927227
+9300YMO1,Yarmouth IOW Ferry Terminal,50.70700207,-1.50078683
+9300LYM1,Lymington Pier Ferry Terminal,50.75728999,-1.52906007
+9300RYD1,Ryde Pier Head Ferry Terminal,50.7394834,-1.16058896
+9300POC1,Portsmouth IOW Car Ferry Terminal,50.79310716,-1.1060691

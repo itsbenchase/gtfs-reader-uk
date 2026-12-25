@@ -1,0 +1,203 @@
+370020032,Attercliffe Road/Staniforth Road,53.39227841,-1.43524262
+370025038,Staniforth Road/Attercliffe Road,53.39185798,-1.43377455
+370020039,Staniforth Road/Palmer Street,53.39058664,-1.43105474
+370020146,Staniforth Road/Ouse Road,53.38966369,-1.42789438
+370020141,Staniforth Road/Wilfrid Road,53.38906111,-1.42408328
+370020143,Staniforth Road/Bramham Road,53.38844699,-1.42162568
+370020144,Staniforth Road/Balfour Drive,53.38759401,-1.4181189
+370021849,Staniforth Road/Gainsford Road,53.3867967,-1.41498739
+370021837,Main Road/Greenland Road,53.38621763,-1.41055996
+370021845,Main Road/Waverley Road,53.38509426,-1.40878634
+370021841,Main Road/Bannham Road,53.38408811,-1.40528223
+370023786,Handsworth Road/Olivers Drive,53.38355525,-1.40297439
+370021844,Handsworth Road/Handsworth Avenue,53.38216576,-1.40013741
+370022760,Handsworth Road/Willow Drive,53.3809933,-1.39935712
+370022762,Handsworth Road/Sheffield Parkway,53.3788063,-1.39702777
+370022748,Handsworth Road/Oakley Road,53.37681736,-1.39477102
+370022746,Richmond Park Road/Richmond Park Crescent,53.37502134,-1.39511212
+370022743,Richmond Park Road/Richmond Park Avenue,53.37311729,-1.39719827
+370027389,Richmond Park Way/Richmond Park Drive,53.37105684,-1.39858003
+370021365,Ringinglow Road/High Storrs Road,53.35656839,-1.52222644
+370021520,Hoober Avenue/Knowle Lane,53.35476054,-1.5197076
+370021518,Knowle Lane/Knowle Croft,53.35482239,-1.51721292
+370021536,Knowle Lane/Ecclesall Road South,53.35465563,-1.51377432
+370021523,Ecclesall Road South/Weetwood Drive,53.35579127,-1.51231907
+370021540,Carter Knowle Road/Ecclesall Road South,53.35625694,-1.50969949
+370021528,Carter Knowle Road/Button Hill,53.35527656,-1.50736697
+370020925,Carter Knowle Road/Carter Knowle Avenue,53.35401326,-1.50401621
+370023810,Carter Knowle Road/Montrose Road,53.35258022,-1.50093806
+370020922,Carter Knowle Road/Glenorchy Road,53.3520492,-1.49863071
+370020920,Carter Knowle Road/Montrose Road,53.35221416,-1.49511337
+370020917,Carter Knowle Road/Bannerdale Road,53.35283965,-1.49211634
+370021107,Carter Knowle Road/Abbeydale Road,53.35423564,-1.48645081
+370021811,Woodseats Road/Athol Road,53.35075788,-1.48456969
+370021813,Woodseats Road/Todwick Road,53.34819723,-1.4827529
+370026722,Woodseats Road/Firbeck Road,53.34706119,-1.48195549
+370021816,Woodseats Road/Chesterfield Road,53.34558277,-1.47890916
+370021823,Chesterfield Road/Nettleham Road,53.34437506,-1.47817286
+370021444,Chesterfield Road/Olivet Road,53.34224366,-1.47792852
+370021442,Chesterfield Road/Cobnar Road,53.34005636,-1.4792919
+370021440,Chesterfield Road/Bromwich Road,53.33939639,-1.4804864
+370021447,Meadowhead/Cobnar Wood,53.33564958,-1.48083225
+370023711,Meadowhead/Roxton Avenue,53.33366385,-1.47894925
+370021757,Meadowhead/Charles Ashmore Road,53.33275066,-1.47772904
+370022033,Meadowhead/Little Norton Lane,53.3305481,-1.47560871
+370022032,Meadowhead/Hunstone Avenue,53.32773669,-1.47403661
+370022050,Chesterfield Road South/Bochum Parkway,53.32554671,-1.47274232
+370022076,Chesterfield Road South/Batemoor Road,53.32328027,-1.47245498
+370022071,Batemoor Road/Chesterfield Road South,53.32182343,-1.4723078
+370022069,Batemoor Road/Whinacre Place,53.32190358,-1.46808831
+370022067,Dyche Lane/Dyche Road,53.32212413,-1.46514311
+370022062,Dyche Road/Dyche Drive,53.32235718,-1.46299339
+370022064,Hazlebarrow Road/Hazlebarrow Crescent,53.32440292,-1.46217201
+370022042,Hazlebarrow Road/Ormond Way,53.32614144,-1.46299094
+370022041,Hazlebarrow Road/Hazlebarrow Drive,53.32694498,-1.46177972
+370022039,Norton Lane/Norton Park View,53.33172444,-1.46320616
+370022036,Norton Lane/Henley Avenue,53.33322319,-1.4626768
+370022092,Norton Lane/Maugerhay,53.33533406,-1.45837038
+370022091,Norton Lane/Hemsworth Road,53.33818338,-1.45243215
+370022079,Norton Avenue/Oaks Park View,53.33778361,-1.44566413
+370022237,Norton Avenue/Lightwood Lane,53.33860245,-1.44198904
+370022244,Norton Avenue/Raeburn Road,53.33988789,-1.4400799
+370022243,Norton Avenue/Bowman Drive,53.34157112,-1.43675359
+370022242,Norton Avenue/Bowman Drive,53.34201731,-1.43416436
+370022660,Norton Avenue/Leighton Road,53.34299478,-1.42990079
+370022685,Ridgeway Road/Gleadless Road,53.34631076,-1.42596612
+370023762,Manor Top Interchange/Hurlfield Road E1,53.35984066,-1.42821858
+370022605,Ridgeway Road/Hurlfield Road,53.35860798,-1.42796461
+370022604,Ridgeway Road/Newlands Road,53.35626399,-1.42652358
+370022603,Ridgeway Road/Chatsworth Park Road,53.35322681,-1.42486667
+370022688,Ridgeway Road/Hollinsend Road,53.35133546,-1.42409591
+370022687,Ridgeway Road/Kirkby Avenue,53.34863082,-1.42429758
+370022684,Ridgeway Road/Gleadless Road,53.34510937,-1.42661312
+370022661,Norton Avenue/Leighton Road,53.34277806,-1.4296934
+370022241,Norton Avenue/Bowman Drive,53.34184204,-1.43322045
+370022240,Norton Avenue/Bowman Drive,53.34130148,-1.43675715
+370022239,Norton Avenue/Raeburn Road,53.33959949,-1.43991847
+370022238,Norton Avenue/Lightwood Lane,53.33810894,-1.4421757
+370022080,Norton Avenue/Mawfa Road,53.33737125,-1.44784707
+370023720,Norton Lane/Hemsworth Road,53.33812745,-1.45199734
+370022093,Norton Lane/Cloonmore Drive,53.33513802,-1.45874829
+370022037,Norton Lane/Henley Avenue,53.33286352,-1.46265128
+370022038,Norton Lane/Bochum Parkway,53.33137343,-1.46310546
+370022044,Bochum Parkway/Jordanthorpe Parkway,53.32975262,-1.46447717
+370022048,Bochum Parkway/Dyche Lane,53.32732926,-1.4693121
+370022031,Meadowhead/Hunstone Avenue,53.32817057,-1.47458682
+370022034,Meadowhead/Little Norton Lane,53.33088251,-1.47602505
+370021758,Meadowhead/Charles Ashmore Road,53.33237197,-1.47746337
+370021448,Meadowhead/Roxton Avenue,53.33409036,-1.47987509
+370021446,Meadowhead/Cobnar Wood,53.33566919,-1.48120745
+370021445,Meadowhead/Abbey Lane,53.33720762,-1.48151918
+370021439,Meadowhead/Abbey Lane,53.33854975,-1.48216372
+370021441,Chesterfield Road/Cobnar Road,53.3398174,-1.48015087
+370021443,Chesterfield Road/Haughton Road,53.34162544,-1.47838665
+370021822,Chesterfield Road/The Dale,53.34327842,-1.47817123
+370021824,Chesterfield Road/Woodseats Road,53.34530302,-1.47865722
+370021814,Woodseats Road/Firbeck Road,53.34721542,-1.48228409
+370021812,Woodseats Road/Todwick Road,53.34842343,-1.48309566
+370021810,Woodseats Road/Athol Road,53.35085799,-1.48485392
+370021106,Carter Knowle Road/Abbeydale Road,53.35413651,-1.4863919
+370020918,Carter Knowle Road/Bannerdale Road,53.35261667,-1.49252462
+370020919,Carter Knowle Road/Archer Lane,53.35214851,-1.49446815
+370020921,Carter Knowle Road/Glenorchy Road,53.35194034,-1.49839162
+370020924,Carter Knowle Road/Springfield Avenue,53.35295244,-1.50182009
+370020926,Carter Knowle Road/Carter Knowle Avenue,53.35402362,-1.50434661
+370021529,Carter Knowle Road/Button Hill,53.35529602,-1.50772732
+370021530,Carter Knowle Road/Ecclesall Road South,53.35624876,-1.5098949
+370021525,Ecclesall Road South/Dunkeld Road,53.35626335,-1.51126197
+370021538,Knowle Lane/Ecclesall Road South,53.35455872,-1.51425619
+370021519,Knowle Lane/Hoober Avenue,53.35462665,-1.51771092
+370026737,Knowle Lane/Haugh Lane,53.35435438,-1.52153005
+370026738,Knowle Lane/Harley Road,53.3545812,-1.52430693
+370021369,Ringinglow Road/Trap Lane,53.35506892,-1.52715608
+370021132,Fulwood Road/Endcliffe Vale Road,53.37360001,-1.51504675
+370021131,Fulwood Road/Tapton Park Road,53.37321256,-1.51703517
+370021128,Fulwood Road/Riverdale Road,53.37198315,-1.5197695
+370021161,Fulwood Road/Hangingwater Road,53.370855,-1.52311876
+370020651,Oakbrook Road/Westwood Road,53.36826073,-1.52173502
+370020632,Rustlings Road/Oakbrook Road,53.36859246,-1.51705734
+370020634,Rustlings Road/Wragby Road,53.36838956,-1.51357295
+370020636,Rustlings Road/Peveril Road,53.3679315,-1.51145913
+370020638,Rustlings Road/Ecclesall Road,53.36680698,-1.50685833
+370020629,Ecclesall Road/Carrington Road,53.36515611,-1.50759871
+370020620,Greystones Road/Ecclesall Road,53.36417192,-1.50870704
+370020617,Greystones Road/Greystones Grange Road,53.36418261,-1.51351565
+370020615,Greystones Road/Greystones Drive,53.36437367,-1.51629354
+370020655,High Storrs Road/Greystones Cliffe,53.36438135,-1.52042598
+370020657,High Storrs Road/Greystones Cliffe,53.36274023,-1.52137605
+370021359,High Storrs Road/High Storrs Drive,53.36051293,-1.52185178
+370021360,High Storrs Road/Highcliffe Road,53.35921621,-1.52126526
+370021362,High Storrs Road/Huntley Road,53.35722099,-1.52133268
+370027675,Springfield Road/Springfield Avenue,53.35055576,-1.50261417
+370021553,Abbeydale Road/Hastings Road,53.34758449,-1.49500281
+370021555,Abbeydale Road/Holt House Grove,53.34911799,-1.49204038
+370021808,Abbeydale Road/Bannerdale Road,53.35051768,-1.48933472
+370021100,Abbeydale Road/Lynmouth Road,53.35206384,-1.4872581
+370021108,Abbeydale Road/Carter Knowle Road,53.3539281,-1.48600379
+370021112,Abbeydale Road/Marden Road,53.35684047,-1.4839254
+370021116,Abbeydale Road/Avenue Road,53.36018369,-1.47964773
+370027076,Abbeydale Road/St Ronans Road,53.36212857,-1.47834679
+370023289,Queens Road/Guernsey Road,53.36481995,-1.47102557
+370023290,Queens Road/Edmund Road,53.36747248,-1.4671755
+370020012,Charlotte Road/Queens Road,53.36885099,-1.46388199
+370023294,Heeley Bank Road/Olive Grove Road,53.36682358,-1.46278031
+370023295,Heeley Bank Road/Spurr Street,53.36488267,-1.46292494
+370023194,East Bank Road/Thornborough Road,53.36369792,-1.45734973
+370023065,East Bank Road/Myrtle Road,53.36256255,-1.45476451
+370022649,East Bank Road/Hallyburton Road,53.36071837,-1.45247402
+370022647,East Bank Road/Eastern Crescent,53.35919116,-1.45070555
+370022644,East Bank Road/East Bank Place,53.35828545,-1.4472764
+370022598,East Bank Road/Berners Road,53.35800714,-1.44347863
+370022593,East Bank Road/Errington Road,53.35848514,-1.43806329
+370027567,Eastern Avenue/Errington Road,53.36116395,-1.44001153
+370023210,Eastern Avenue/Berners Road,53.36074933,-1.44554658
+370022645,Eastern Avenue/Eastern Crescent,53.35980946,-1.44833855
+370023291,Queens Road/Heeley Bank Road,53.36790834,-1.46614812
+370020009,Queens Road/Edmund Road,53.36662262,-1.46808779
+370023288,Queens Road/London Road,53.36429151,-1.47145288
+370021159,Abbeydale Road/Chippinghouse Road,53.36258467,-1.47781528
+370021115,Abbeydale Road/Empire Road,53.35953765,-1.47991103
+370021114,Abbeydale Road/Leyburn Road,53.35795789,-1.48249955
+370021111,Abbeydale Road/Marden Road,53.35614185,-1.48450477
+370021110,Abbeydale Road/Edgedale Road,53.35468117,-1.48554402
+370021109,Abbeydale Road/Woodseats Road,53.3523761,-1.48671352
+370021809,Abbeydale Road/Archer Road,53.3512757,-1.48792855
+370021807,Abbeydale Road/Troutbeck Road,53.35052532,-1.48901916
+370021552,Abbeydale Road/Archer Road,53.34626842,-1.49625007
+370021558,Springfield Road/Hastings Road,53.34852392,-1.50036951
+370021560,Springfield Road/Stowe Avenue,53.34947077,-1.50109453
+370021562,Springfield Road/Springfield Avenue,53.3504939,-1.50287027
+370023605,Springfield Road/Button Hill,53.3511205,-1.50657359
+370021526,Woodholm Road/Woodholm Place,53.35334763,-1.51043896
+370023683,Woodholm Road/Ecclesall Road South,53.35414776,-1.51266834
+370021363,High Storrs Road/Ringinglow Road,53.35708658,-1.52143936
+370021361,High Storrs Road/Huntley Grove,53.35882175,-1.52152511
+370021358,High Storrs Road/High Storrs Drive,53.36085515,-1.52201324
+370020656,High Storrs Road/Greystones Cliffe,53.36298297,-1.52138836
+370020614,Greystones Road/High Storrs Road,53.36449493,-1.51961322
+370020616,Greystones Road/Greystones Drive,53.36449853,-1.51605169
+370020618,Greystones Road/Louth Road,53.36412525,-1.51267478
+370020619,Greystones Road/Onslow Road,53.36419119,-1.50902239
+370020621,Ecclesall Road/Greystones Road,53.36459177,-1.50807106
+370020630,Ecclesall Road/Carrington Road,53.36569497,-1.5074873
+370020637,Rustlings Road/Ecclesall Road,53.36677351,-1.50745984
+370020635,Rustlings Road/Endcliffe Park,53.36792521,-1.51212047
+370020633,Rustlings Road/Wragby Road,53.36846538,-1.51453393
+370027232,Endcliffe Vale Road/Endcliffe Hall Avenue,53.37202781,-1.51084115
+370022744,Richmond Park Road/Richmond Park Avenue,53.37359373,-1.39720658
+370022745,Richmond Park Road/Richmond Park Crescent,53.37487981,-1.39556506
+370022747,Handsworth Road/Sheffield Parkway,53.37692819,-1.39535569
+370022761,Handsworth Road/Clifton Crescent,53.37926002,-1.39787823
+370022759,Handsworth Road/Willow Drive,53.38078749,-1.39954041
+370021843,Handsworth Road/Handsworth Avenue,53.38262951,-1.4011983
+370023787,Main Road/Logan Road,53.38359496,-1.40372554
+370021842,Main Road/Ross Street,53.38420937,-1.40616757
+370021846,Main Road/Prince of Wales Road,53.38500557,-1.40902812
+370021839,Staniforth Road/Kirby Close,53.38623566,-1.412394
+370023618,Staniforth Road/Acres Hill Road,53.38684554,-1.41578359
+370027181,Staniforth Road/Balfour Road,53.38770619,-1.41900448
+370020142,Staniforth Road/Tockwith Road,53.38865939,-1.42279561
+370020122,Staniforth Road/Ouseburn Road,53.38918433,-1.4254048
+370020145,Staniforth Road/Ouse Road,53.38980376,-1.42899016
+370020040,Staniforth Road/Woodbourn Road,53.39064322,-1.43161034
+370025037,Staniforth Road/Attercliffe Road,53.39184136,-1.43406047

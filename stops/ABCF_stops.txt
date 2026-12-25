@@ -1,0 +1,8 @@
+9300FEO,Feolin Jura Ferry Terminal,55.84697575,-6.09063754
+9300PAK,Port Askaig Islay Ferry Terminal,55.84770738,-6.10510175
+9300EAI,Easdale Seil Ferry Landing,56.29359284,-5.65159761
+9300EAS,Easdale Island Ferry Landing,56.29301113,-5.65454942
+9300CUN,North Cuan Seil Ferry Terminal,56.26774057,-5.62938658
+9300LUI,South Cuan Luing Ferry Terminal,56.26646138,-5.63314303
+9300PAP,Port Appin Ferry Terminal,56.55326847,-5.41488419
+9300PRA,Port Ramsay Lismore Ferry Terminal,56.55973504,-5.42816633

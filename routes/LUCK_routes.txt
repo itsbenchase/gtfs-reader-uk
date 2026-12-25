@@ -1,0 +1,2 @@
+Red;Corhampton Park - Mayville High School;[5088824119570729611, 7332083410532673447];[07:27, 16:04];[[1, 2, 4], [1, 2, 4]]
+Yellow;Petrol Station - Mayville High School;[3789169667059895144, 5588655495916112583];[07:05, 16:04];[[1, 2, 4], [1, 2, 4]]

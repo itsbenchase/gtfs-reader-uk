@@ -1,0 +1,1 @@
+952;Messines Lane Stillington, Newton Aycliffe, Rushyford, Sedgefield, Fishburn, Trimdon Village, Commercial Street, Trimdon Colliery;[7767084843026141375, 3142897130995269247, 5691101889944692468];[06:45, 11:30, 16:15];[[0, 1, 2, 3, 4], [3, 4], [0, 1, 2, 3]]

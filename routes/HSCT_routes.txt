@@ -1,0 +1,8 @@
+1;Church Green - Shelter;[8857455673895852445, 689628333683421296];[09:31, 12:05];[[1], [1]]
+11;The Old Crown - Felixstowe Pier;[];[];[]
+14;Church Green - Tesco;[];[];[]
+3;The Pump - Argos Store;[];[];[]
+4;Chapel Road - Superstore;[1501365339820923720, 5884758103750280297];[09:31, 13:15];[[4], [4]]
+5;Church Green - John Lewis;[];[];[]
+6;The Pump - Abbey Gardens;[];[];[]
+8;Village Sign - John Lewis;[];[];[]

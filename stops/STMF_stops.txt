@@ -1,0 +1,2 @@
+9300MAW1,St Mawes Ferry Landing,50.15804439,-5.0141528
+9300FAL1,Falmouth Prince of Wales Pier Ferry Landing,50.15652971,-5.06986958

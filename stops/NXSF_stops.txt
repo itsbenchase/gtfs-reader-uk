@@ -1,0 +1,2 @@
+9300NSH1,North Shields Ferry Terminal,55.00387556,-1.44412517
+9300SSH1,South Shields Ferry Terminal,54.997267,-1.44137157
