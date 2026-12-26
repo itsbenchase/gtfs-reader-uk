@@ -19,7 +19,7 @@ function funct() {
   const parsedUrl = new URL(document.URL);
   agency = parsedUrl.searchParams.get('agency');
   
-  const testAgencyUrl = `https://localtransit.app/routes/${agency}_routes.txt`;
+  const testAgencyUrl = `https://uk.localtransit.app/routes/${agency}_routes.txt`;
 
   fetch(testAgencyUrl)
     .then(r => r.text())
@@ -50,8 +50,8 @@ function funct() {
 }
 
 function loadTripsAndStops() {
-  const tripsUrl = `https://localtransit.app/trips/${agency}_trips.txt`;
-  const stopUrl = `https://localtransit.app/stops/${agency}_stops.txt`;
+  const tripsUrl = `https://uk.localtransit.app/trips/${agency}_trips.txt`;
+  const stopUrl = `https://uk.localtransit.app/stops/${agency}_stops.txt`;
 
   Promise.all([
     fetch(tripsUrl).then(r => r.text()),
