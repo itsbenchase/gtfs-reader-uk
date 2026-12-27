@@ -449,12 +449,45 @@ public class GtfsGbSplitter {
                     .thenComparing(s -> s.departure));
         }
 
+        long exactRunDrops = 0;
         long exactDrops = 0;
         long semanticMerges = 0;
+
+        // 1. Strict exact-run dedup across border ZIPs (days + ordered stopId@departure, ignoring routeLabel/headsign)
+        Map<String, TripRecord> byExactRun = new HashMap<>();
+        List<TripRecord> afterExactRun = new ArrayList<>();
+        for (TripRecord tr : tripsByScopedId.values()) {
+            List<Integer> days = serviceDays.getOrDefault(tr.serviceId, List.of());
+            if (days.isEmpty()) continue;
+            String exactRunKey = buildExactRunKey(tr, days);
+
+            TripRecord prevRun = byExactRun.get(exactRunKey);
+            if (prevRun != null) {
+                exactRunDrops++;
+                if (isBetterTrip(tr, prevRun)) {
+                    byExactRun.put(exactRunKey, tr);
+                }
+            } else {
+                byExactRun.put(exactRunKey, tr);
+            }
+        }
+
+        // Preserve deterministic order for surviving exact-run winners
+        Set<String> winningScopedIds = new HashSet<>();
+        for (TripRecord tr : byExactRun.values()) {
+            winningScopedIds.add(tr.scopedTripId);
+        }
+        for (TripRecord tr : tripsByScopedId.values()) {
+            if (winningScopedIds.contains(tr.scopedTripId)) {
+                afterExactRun.add(tr);
+            }
+        }
+
+        // 2. Raw trip_id overlap + semantic dedup on surviving runs
         Map<String, TripRecord> byRawTripId = new HashMap<>();
         Map<String, TripRecord> bySemanticKey = new HashMap<>();
 
-        for (TripRecord tr : tripsByScopedId.values()) {
+        for (TripRecord tr : afterExactRun) {
             List<Integer> days = serviceDays.getOrDefault(tr.serviceId, List.of());
             if (days.isEmpty()) continue;
             String semanticKey = buildSemanticKey(tr, days);
@@ -563,6 +596,8 @@ public class GtfsGbSplitter {
         try (BufferedWriter bw = Files.newBufferedWriter(reportOut, StandardCharsets.UTF_8)) {
             bw.write("staged_trips=" + tripsByScopedId.size());
             bw.newLine();
+            bw.write("exact_run_border_drops=" + exactRunDrops);
+            bw.newLine();
             bw.write("exact_raw_trip_id_overlaps=" + exactDrops);
             bw.newLine();
             bw.write("semantic_duplicate_merges=" + semanticMerges);
@@ -579,9 +614,18 @@ public class GtfsGbSplitter {
         return candidate.stopTimes.size() > current.stopTimes.size();
     }
 
+    private static String buildExactRunKey(TripRecord tr, List<Integer> days) {
+        StringBuilder sb = new StringBuilder();
+        sb.append(days).append('|');
+        for (StopTimeEntry st : tr.stopTimes) {
+            sb.append(st.stopId).append('@').append(st.departure).append(',');
+        }
+        return sb.toString();
+    }
+
     private static String buildSemanticKey(TripRecord tr, List<Integer> days) {
         StringBuilder sb = new StringBuilder();
-        sb.append(tr.routeLabel.toLowerCase(Locale.ROOT)).append('|').append(days).append('|');
+        sb.append(tr.routeLabel.trim().toLowerCase(Locale.ROOT)).append('|').append(days).append('|');
         for (StopTimeEntry st : tr.stopTimes) {
             sb.append(st.stopId).append('@').append(st.departure).append(',');
         }

@@ -13,7 +13,7 @@ D2;Temple Hill - Dartford - Bean - Longfield Academy;[1321757289573069052, 54020
 Dart3;Dartford - Temple Hill - Knockhall Primary School;[1854550035448222602, 2346042191050219869];[07:38, 15:25];[[0, 4], [0, 4]]
 DW1;Stone - Dartford - Wilmington;[8906408946612105384, 2068411933699309033];[07:31, 15:40];[[0, 4], [0, 4]]
 M1;Kings Farm - Gravesend - Istead Rise - Meopham;[7090359813767565814, 6086387476149655635];[07:14, 15:15];[[0, 4], [0, 4]]
-Meopham1;Kings Farm - Gravesend - Istead Rise - Meopham;[586353798036750091, 3588475633253356918];[07:14, 15:15];[[0, 4], [0, 4]]
+Meopham1;Kings Farm - Gravesend - Istead Rise - Meopham;[];[];[]
 NAG1;New Ash Green - Denton;[3178289844077321012, 8570830892071674093, 6807461326795974113];[07:10, 13:30, 15:35];[[0, 4], [4], [0]]
 NAG2;New Ash Green - St Georges School;[18394511128996517, 152397390367328880, 605698742947208550];[07:25, 14:05, 15:25];[[0, 4], [4], [0]]
 V1;Vigo - Meopham - St John's School;[3992688877885005877, 7672844941527316142, 4995637080018733818];[07:15, 13:40, 15:35];[[0, 4], [4], [0]]

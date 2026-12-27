@@ -813,5 +813,5 @@ arcscribeltd;Arcscribe Ltd
 goaheadlondon;Go-Ahead London
 houstonsminicoaches;Houstons Minicoaches
 londonbuses;London Buses
-NMBC;Nottingham Minibuses and Coaches Ltd
+nottinghamminibusesandcoachesltd;Nottingham Minibuses and Coaches Ltd
 westyorksroadcarco;West Yorks Road Car Co.

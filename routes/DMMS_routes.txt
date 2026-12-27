@@ -2,4 +2,4 @@
 442;Thomas More Nth Tyne to West Monkseaton;[3229836014221838892, 608872207785062271];[15:15, 15:15];[[0, 4], [0, 1, 2, 4]]
 678;Hadrian Lodge - St Thomas More RC High School;[981338541491073787, 3745182610271492921];[08:05, 08:05];[[0, 1, 2, 4], [0, 4]]
 680;Thomas More Nth Tyne to Killingworth Bus Station;[4896181754544429525, 6007490142873669407];[07:45, 07:45];[[0, 4], [0, 1, 2, 3, 4]]
-687;St Thomas More RC Academy - Wallsend;[6580438734062522241, 3894288552329703195];[15:15, 15:15];[[0, 4], [0, 4]]
+687;St Thomas More RC Academy - Wallsend;[6580438734062522241];[15:15];[[0, 4]]

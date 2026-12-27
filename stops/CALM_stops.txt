@@ -1,7 +1,5 @@
 9300WMB,Wemyss Bay Ferry Terminal,55.87574303,-4.89080897
 9300RAY,Rothesay Ferry Terminal,55.83848685,-5.05422801
-9300LHL,Lochaline Ferry Terminal,56.53668043,-5.77503556
-9300FIB,Fishnish Ferry Terminal,56.51474079,-5.81033983
 9300RHU,Rhubodach Bute Ferry Terminal,55.9206884,-5.1588969
 9300COT,Colintraive Ferry Terminal,55.92335402,-5.15275763
 9300CNU,Craignure Mull Ferry Terminal,56.47075937,-5.70631302
@@ -10,18 +8,16 @@
 9300OKF,Oban Kerrera Ferry,56.39705869,-5.51026531
 9300GUR,Gourock Ferry Terminal,55.96069057,-4.81471254
 9300DNU,Dunoon Ferry Terminal,55.94647716,-4.92131088
-9300TYL,Tayinloan Ferry Terminal,55.65756501,-5.66911368
-9300AMH,Gigha Ferry Terminal,55.67762209,-5.73386743
 9300LMR,Lismore Ferry Terminal,56.51115924,-5.49206809
 9300TOB,Tobermory Mull Ferry Terminal,56.62331991,-6.06335781
 9300KLB,Kilchoan Ferry Terminal,56.6885739,-6.09397575
-9300CUM,Cumbrae Ferry Terminal,55.78671004,-4.89824551
-9300LGS,Largs Ferry Terminal,55.79494531,-4.87101346
 9300MLG,Mallaig (CalMac) Ferry Terminal,57.00683524,-5.82806869
 9300ARM,Armadale Ferry Terminal,57.06459706,-5.8947432
 9300ERI,Eriskay Ferry Terminal,57.07093044,-7.30824696
 9300AHB,Aird Mhor Barra Ferry Terminal,57.00861008,-7.40332119
 9300KGN,Kilcreggan Ferry Terminal,55.98470319,-4.82045063
+9300CUM,Cumbrae Ferry Terminal,55.78671004,-4.89824551
+9300LGS,Largs Ferry Terminal,55.79494531,-4.87101346
 9300BRB,Brodick Isle of Arran Ferry Terminal,55.57713474,-5.13891049
 9300ARD,Ardrossan Ferry Terminal,55.64020556,-4.82415406
 9300SCO,Sconser Isle Of Skye Ferry Terminal,57.3139679,-6.11032881
@@ -34,7 +30,11 @@
 9300LEV,Leverburgh Harris Ferry Terminal,57.76654143,-7.0252581
 9300LCT,Tarbert (Loch Fyne) Ferry Terminal,55.86616561,-5.40376612
 9300PAV,Portavadie Ferry Terminal,55.87650569,-5.31655193
+9300AMH,Gigha Ferry Terminal,55.67762209,-5.73386743
+9300TYL,Tayinloan Ferry Terminal,55.65756501,-5.66911368
 9300TRN,Troon Ferry Terminal,55.54910286,-4.68290049
+9300FIB,Fishnish Ferry Terminal,56.51474079,-5.81033983
+9300LHL,Lochaline Ferry Terminal,56.53668043,-5.77503556
 9300LMA,Lochmaddy North Uist Ferry Terminal,57.59651917,-7.15767224
 9300UIG,Uig Skye Ferry Terminal,57.58634073,-6.37644686
 9300STO,Stornoway Lewis Ferry Terminal,58.20616297,-6.3872028
